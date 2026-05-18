@@ -1,0 +1,8 @@
+[{
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.Kaleabs_budget_app.com",
+      "sha256_cert_fingerprints": ["b8:eb:f8:15:ae:60:54:21:2a:15:68:cf:96:94:94:3f:1a:ca:eb:8c:82:ea:0b:2e:8e:6b:c4:2b:d7:52:59:34"]
+    }
+  }]
